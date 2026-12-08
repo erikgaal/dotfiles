@@ -19,6 +19,7 @@ defaults:
   com.apple.screencapture:
     disable-shadow: -bool true
     location: -string "~/Pictures/Screenshots"
+    target-screenshot: -string "clipboard"
   com.apple.Music:
     userWantsPlaybackNotifications: -bool true
   com.apple.Safari:
